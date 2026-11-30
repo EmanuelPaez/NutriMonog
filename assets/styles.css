@@ -1,0 +1,199 @@
+/* NutriMonog | Laboratorio de Nutrición Animal - Scientific Dashboard Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --nm-green-dark: #1B4332;
+    --nm-green-mid: #2D6A4F;
+    --nm-green-light: #40916C;
+    --nm-beige-bg: #FAF7F0;
+    --nm-beige-card: #F3ECE0;
+    --nm-white: #FFFFFF;
+    --nm-gold: #C89B3C;
+    --nm-gold-soft: #F7ECD2;
+    --nm-border: #E2DACB;
+    --nm-text: #1F2923;
+    --nm-muted: #5C6B62;
+    --nm-danger: #B23A48;
+    --nm-warn: #B7791F;
+}
+
+.stApp {
+    background-color: var(--nm-beige-bg);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+    color: var(--nm-text);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #153527 0%, #1B4332 60%, #23533E 100%);
+    color: #FFFFFF;
+    border-right: 3px solid var(--nm-gold);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #F6F4EE;
+}
+
+section[data-testid="stSidebar"] .stRadio > label {
+    font-weight: 600;
+    color: #E9D8A6 !important;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 8px 12px;
+    margin-bottom: 5px;
+    transition: all 0.18s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: rgba(200, 155, 60, 0.22);
+    border-color: var(--nm-gold);
+}
+
+/* Header Banner */
+.nm-hero {
+    background: linear-gradient(135deg, #1B4332 0%, #2D6A4F 72%, #3A7D5C 100%);
+    color: #FFFFFF;
+    padding: 22px 26px;
+    border-radius: 16px;
+    border-left: 6px solid var(--nm-gold);
+    box-shadow: 0 8px 24px rgba(27, 67, 50, 0.14);
+    margin-bottom: 18px;
+}
+
+.nm-hero-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin: 0;
+    color: #FFFFFF;
+    letter-spacing: 0.2px;
+}
+
+.nm-hero-slogan {
+    color: #F3D999;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-top: 4px;
+    margin-bottom: 10px;
+}
+
+.nm-hero-desc {
+    color: #ECF4EE;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Metric & Content Cards */
+.nm-card {
+    background-color: var(--nm-white);
+    border: 1px solid var(--nm-border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    box-shadow: 0 3px 12px rgba(27, 67, 50, 0.05);
+    margin-bottom: 14px;
+}
+
+.nm-kpi {
+    background-color: var(--nm-white);
+    border: 1px solid var(--nm-border);
+    border-top: 4px solid var(--nm-green-mid);
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: 0 3px 10px rgba(27, 67, 50, 0.05);
+    min-height: 108px;
+}
+
+.nm-kpi-gold {
+    border-top-color: var(--nm-gold);
+}
+
+.nm-kpi-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--nm-muted);
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.nm-kpi-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--nm-green-dark);
+    line-height: 1.2;
+}
+
+.nm-kpi-sub {
+    font-size: 0.80rem;
+    color: var(--nm-muted);
+    margin-top: 5px;
+}
+
+/* Badges de calidad científica */
+.nm-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.nm-badge-verificado {
+    background-color: #D8F3DC;
+    color: #1B4332;
+    border: 1px solid #95D5B2;
+}
+
+.nm-badge-preliminar {
+    background-color: #FDF3DC;
+    color: #8A6112;
+    border: 1px solid #E9C46A;
+}
+
+.nm-badge-faltante {
+    background-color: #FADBD8;
+    color: #8E1B28;
+    border: 1px solid #E6B0AA;
+}
+
+/* Animal Profile Card */
+.nm-animal-card {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F7F2E7 100%);
+    border: 1.5px solid #D9CEB8;
+    border-left: 6px solid var(--nm-green-dark);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(27, 67, 50, 0.07);
+}
+
+/* Buttons */
+.stButton > button, .stDownloadButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid var(--nm-green-mid);
+    transition: all 0.15s ease;
+}
+
+.stButton > button[kind="primary"] {
+    background-color: var(--nm-green-dark);
+    color: #FFFFFF;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--nm-green-mid);
+    border-color: var(--nm-gold);
+}
+
+/* Tables & Expanders */
+div[data-testid="stExpander"] {
+    background-color: var(--nm-white);
+    border: 1px solid var(--nm-border);
+    border-radius: 12px;
+}

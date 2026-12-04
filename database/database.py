@@ -59,7 +59,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Maíz triturado",
                 "categoria": "Energético",
-                "cantidad_original_g": 565.0,
+                "cantidad_original_g": 610.0,
                 "precio_cop_kg": 1131.0,
                 "proteina_cruda": 8.5,
                 "energia_metabolizable": 3160.0,
@@ -137,7 +137,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Harina de pescado",
                 "categoria": "Proteico animal",
-                "cantidad_original_g": 30.0,
+                "cantidad_original_g": 0.0,
                 "precio_cop_kg": 6000.0,
                 "proteina_cruda": 62.0,
                 "energia_metabolizable": 3050.0,
@@ -163,7 +163,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Aceite vegetal",
                 "categoria": "Energético / Lípido",
-                "cantidad_original_g": 15.0,
+                "cantidad_original_g": 10.0,
                 "precio_cop_kg": 6500.0,
                 "proteina_cruda": 0.0,
                 "energia_metabolizable": 8750.0,
@@ -241,7 +241,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Carbonato de calcio",
                 "categoria": "Mineral",
-                "cantidad_original_g": 10.0,
+                "cantidad_original_g": 20.0,
                 "precio_cop_kg": 1200.0,
                 "proteina_cruda": 0.0,
                 "energia_metabolizable": 0.0,
@@ -267,7 +267,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Fosfato dicálcico",
                 "categoria": "Mineral",
-                "cantidad_original_g": 12.0,
+                "cantidad_original_g": 0.0,
                 "precio_cop_kg": 4000.0,
                 "proteina_cruda": 0.0,
                 "energia_metabolizable": 0.0,
@@ -293,7 +293,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Sal para alimentación animal",
                 "categoria": "Mineral",
-                "cantidad_original_g": 3.0,
+                "cantidad_original_g": 0.0,
                 "precio_cop_kg": 1000.0,
                 "proteina_cruda": 0.0,
                 "energia_metabolizable": 0.0,
@@ -319,7 +319,7 @@ def seed_initial_data(conn: sqlite3.Connection) -> None:
             {
                 "nombre": "Premezcla pollitas desarrollo",
                 "categoria": "Aditivo / Premezcla",
-                "cantidad_original_g": 5.0,
+                "cantidad_original_g": 0.0,
                 "precio_cop_kg": 12000.0,
                 "proteina_cruda": 0.0,
                 "energia_metabolizable": 0.0,

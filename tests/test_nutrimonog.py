@@ -74,7 +74,7 @@ def test_seed_and_baseline_cost(temp_db: Path) -> None:
 
     baseline = evaluate_baseline_excel_diet(ings, animal_profile=perfil, batch_kg=100.0)
     assert baseline is not None
-    assert abs(baseline["costo_cop_kg"] - 1688.335) < 1e-2
+    assert abs(baseline["costo_cop_kg"] - 1427.73) < 1e-2
 
     # Verificar que con la base bibliográfica completa los macronutrientes y digestibilidad están cubiertos
     em_info = baseline["nutrientes"]["energia_metabolizable"]

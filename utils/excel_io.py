@@ -107,18 +107,18 @@ def create_base_excel_file(target_path: Optional[Path] = None) -> Path:
         "Costo en esta fórmula (COP)",
     ]
     raw1 = [
-        ["Maíz triturado", 565, 1131, 1.131, 639.015],
+        ["Maíz triturado", 610, 1131, 1.131, 689.91],
         ["Harina de soya tostada", 245, 2036, 2.036, 498.82],
         ["Salvado de trigo", 100, 1100, 1.1, 110],
-        ["Harina de pescado", 30, 6000, 6, 180],
-        ["Aceite vegetal", 15, 6500, 6.5, 97.5],
+        ["Harina de pescado", 0, 6000, 6, 0],
+        ["Aceite vegetal", 10, 6500, 6.5, 65],
         ["Alfalfa seca molida", 10, 2500, 2.5, 25],
         ["Moringa seca molida", 5, 3000, 3, 15],
-        ["Carbonato de calcio", 10, 1200, 1.2, 12],
-        ["Fosfato dicálcico", 12, 4000, 4, 48],
-        ["Sal para alimentación animal", 3, 1000, 1, 3],
-        ["Premezcla pollitas desarrollo", 5, 12000, 12, 60],
-        ["TOTAL", 1000, None, None, 1688.335],
+        ["Carbonato de calcio", 20, 1200, 1.2, 24],
+        ["Fosfato dicálcico", 0, 4000, 4, 0],
+        ["Sal para alimentación animal", 0, 1000, 1, 0],
+        ["Premezcla pollitas desarrollo", 0, 12000, 12, 0],
+        ["TOTAL", 1000, None, None, 1427.73],
     ]
     _style_sheet(ws1, h1, raw1)
 
@@ -143,17 +143,17 @@ def create_base_excel_file(target_path: Optional[Path] = None) -> Path:
         "Notas / verificación",
     ]
     raw2 = [
-        ["Maíz triturado", 565, 56.5, 1131, 639.015, 8.5, 3160, 2.2, 0.02, 0.28, 0.07, 84.0, 87.5, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Maize grain); AID broilers", "Referencia tal cual (87% MS)."],
+        ["Maíz triturado", 610, 61.0, 1131, 689.91, 8.5, 3160, 2.2, 0.02, 0.28, 0.07, 84.0, 87.5, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Maize grain); AID broilers", "Referencia tal cual (87% MS)."],
         ["Harina de soya tostada", 245, 24.5, 2036, 498.82, 36.5, 3300, 5.0, 0.28, 0.54, 0.20, 87.0, 79.0, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Full-fat toasted soybean)", "Soya integral tostada (~89% MS)."],
         ["Salvado de trigo", 100, 10, 1100, 110, 15.4, 1450, 9.5, 0.13, 1.00, 0.28, 68.0, 52.0, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Wheat bran); AID broilers", "Subproducto fibroso de trigo (~88% MS)."],
-        ["Harina de pescado", 30, 3, 6000, 180, 62.0, 3050, 0.5, 4.25, 2.65, 2.40, 88.0, 85.0, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Fish meal 60-65% PC)", "Alta disponibilidad mineral y aminoacídica."],
-        ["Aceite vegetal", 15, 1.5, 6500, 97.5, 0.0, 8750, 0.0, 0.0, 0.0, 0.0, None, 90.0, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Soybean / vegetable oil)", "Lípido puro sin proteína ni minerales."],
+        ["Harina de pescado", 0, 0, 6000, 0, 62.0, 3050, 0.5, 4.25, 2.65, 2.40, 88.0, 85.0, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Fish meal 60-65% PC)", "Alta disponibilidad mineral y aminoacídica."],
+        ["Aceite vegetal", 10, 1.0, 6500, 65.0, 0.0, 8750, 0.0, 0.0, 0.0, 0.0, None, 90.0, "Verificado", "Feedipedia / INRAE-CIRAD-AFZ (Soybean / vegetable oil)", "Lípido puro sin proteína ni minerales."],
         ["Alfalfa seca molida", 10, 1, 2500, 25, 18.0, 1450, 22.5, 2.10, 0.27, 0.18, 55.0, 42.0, "Verificado", "Feedipedia / FEDNA (Alfalfa deshidratada 18% PB)", "Baja proporción fítica; fuente de fibra y xantofilas."],
         ["Moringa seca molida", 5, 0.5, 3000, 15, 26.0, 2159, 12.5, 2.20, 0.30, 0.12, 52.0, 49.5, "Verificado", "Feedipedia & SciELO Brazil (AMEn MOLM en pollos)", "Inclusión moderada por fibra y taninos."],
-        ["Carbonato de calcio", 10, 1, 1200, 12, 0.0, 0.0, 0.0, 38.0, 0.0, 0.0, None, None, "Verificado", "Feedipedia / FEDNA (Calcium carbonate)", "Fuente cálcica pura (CaCO3)."],
-        ["Fosfato dicálcico", 12, 1.2, 4000, 48, 0.0, 0.0, 0.0, 24.0, 18.0, 15.3, None, None, "Verificado", "FEDNA / Rostagno / Feedipedia (Dicalcium phosphate)", "P disponible al 85% de disponibilidad relativa en aves."],
-        ["Sal para alimentación animal", 3, 0.3, 1000, 3, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, None, None, "Verificado", "Feedipedia / NRC (Sodium chloride)", "NaCl grado alimentación animal."],
-        ["Premezcla pollitas desarrollo", 5, 0.5, 12000, 60, 0.0, 0.0, 0.0, 22.0, 0.0, 0.0, None, None, "Verificado", "Estándar premezcla avícola portador CaCO3 (DSM / Engormix)", "0% PC/EM/Fibra/P; confirmar etiqueta comercial del fabricante."],
+        ["Carbonato de calcio", 20, 2.0, 1200, 24.0, 0.0, 0.0, 0.0, 38.0, 0.0, 0.0, None, None, "Verificado", "Feedipedia / FEDNA (Calcium carbonate)", "Fuente cálcica pura (CaCO3)."],
+        ["Fosfato dicálcico", 0, 0, 4000, 0, 0.0, 0.0, 0.0, 24.0, 18.0, 15.3, None, None, "Verificado", "FEDNA / Rostagno / Feedipedia (Dicalcium phosphate)", "P disponible al 85% de disponibilidad relativa en aves."],
+        ["Sal para alimentación animal", 0, 0, 1000, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, None, None, "Verificado", "Feedipedia / NRC (Sodium chloride)", "NaCl grado alimentación animal."],
+        ["Premezcla pollitas desarrollo", 0, 0, 12000, 0, 0.0, 0.0, 0.0, 22.0, 0.0, 0.0, None, None, "Verificado", "Estándar premezcla avícola portador CaCO3 (DSM / Engormix)", "0% PC/EM/Fibra/P; confirmar etiqueta comercial del fabricante."],
     ]
     _style_sheet(ws2, h2, raw2)
 

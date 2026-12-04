@@ -8,7 +8,7 @@
 
 1. **Dashboard principal**: KPIs del laboratorio, distribución de materias primas, comparación de costos y cobertura nutricional.
 2. **Perfil del animal**: Ficha editable de especie, raza/genética, peso, edad, sistema de manejo y requerimientos nutricionales (pre-cargado con **Gallina criolla — 4 meses, 1.345 kg, 80 g/día**, marcado como pendiente de validación bibliográfica).
-3. **Banco de materias primas**: Base editable en SQLite con los 11 ingredientes iniciales del Excel base (costo original `1,688.335 COP/kg`), búsqueda, filtros, validaciones y preservación estricta de datos desconocidos como `Pendiente` (nunca sustituidos por `0`).
+3. **Banco de materias primas**: Base editable en SQLite con los 11 ingredientes iniciales del Excel base (costo original `1,427.73 COP/kg`), búsqueda, filtros, validaciones y preservación estricta de datos desconocidos como `Pendiente` (nunca sustituidos por `0`).
 4. **Formulador inteligente**: Programación lineal exacta con 3 modos:
    - **A. Menor costo**
    - **B. Ajuste nutricional** (programación por metas)
